@@ -3,7 +3,7 @@ import cors from "cors";
 import cookieParser from "cookie-parser";
 import dotenv from "dotenv";
 import {errorHandler} from "./data/assets.js";
-
+import {connectDB} from "./config/db.js";
 
 const app = express();
 dotenv.config();
